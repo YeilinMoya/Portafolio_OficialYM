@@ -19,5 +19,5 @@ export const site: SiteConfig = {
   linkedin: 'https://www.linkedin.com/in/yeilin-moya-449b82413/',
   whatsapp: 'https://wa.me/50686164902',
   cv: { es: '/cv-yeilin-moya-es.pdf', en: '/cv-yeilin-moya-en.pdf' },
-  siteUrl: 'https://yeilin-moya.vercel.app',
+  siteUrl: 'https://portafoliooficialym.vercel.app/',
 }
