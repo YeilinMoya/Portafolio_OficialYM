@@ -1,0 +1,103 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@theme inline {
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-pixel), var(--font-body), sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-line: var(--line);
+  --color-mint: var(--mint);
+  --color-mint-dim: var(--mint-dim);
+  --color-amber: var(--amber);
+  --color-ink: var(--ink);
+  --color-bone: var(--bone);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+}
+
+:root {
+  color-scheme: dark;
+  --ink: #070a10;
+  --background: #0d1119;
+  --surface: #141b26;
+  --surface-raised: #1b2433;
+  --line: #263145;
+  --bone: #f3f0e7;
+  --foreground: var(--bone);
+  --muted-foreground: #98a4b9;
+  --mint: #5be3b0;
+  --mint-dim: #2c8a6e;
+  --amber: #ffc25c;
+  --primary: var(--mint);
+  --primary-foreground: #06120d;
+  --secondary: var(--surface-raised);
+  --border: var(--line);
+  --ring: var(--mint);
+}
+
+@layer base {
+  *,
+  ::before,
+  ::after {
+    border-color: var(--line);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  }
+
+  ::selection {
+    background-color: var(--mint);
+    color: var(--ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--mint);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+    }
+  }
+}
+
+@utility crt-lines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgb(7 10 16 / 0.22) 0,
+    rgb(7 10 16 / 0.22) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+@utility pixel-grid {
+  background-image:
+    linear-gradient(to right, rgb(38 49 69 / 0.6) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(38 49 69 / 0.6) 1px, transparent 1px);
+  background-size: 32px 32px;
+}

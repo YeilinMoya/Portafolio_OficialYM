@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "title": "Yeilin Moya · Desarrolladora Full Stack Junior",
+    "description": "Portafolio de Yeilin Moya, desarrolladora full stack junior en Costa Rica. Sistemas web completos, del diseño a la base de datos."
+  },
+  "a11y": {
+    "skipToContent": "Saltar al contenido",
+    "primaryNav": "Navegación principal",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "language": "Idioma",
+    "home": "Yeilin Moya, ir al inicio",
+    "newTab": "Se abre en una pestaña nueva"
+  },
+  "nav": {
+    "inicio": "Inicio",
+    "proyectos": "Proyectos",
+    "stack": "Stack",
+    "sobreMi": "Sobre mí",
+    "contacto": "Contacto",
+    "talk": "Hablemos"
+  },
+  "hero": {
+    "available": "Disponible para trabajar",
+    "location": "Costa Rica",
+    "timezone": "UTC-6",
+    "role": "Desarrolladora Full Stack Junior",
+    "tagline": "Construyo sistemas web completos, del diseño a la base de datos.",
+    "ctaProjects": "Ver proyectos",
+    "ctaContact": "Hablemos",
+    "ctaCv": "Descargar CV",
+    "player": "Jugadora 1",
+    "classLabel": "Clase",
+    "classValue": "Full Stack",
+    "levelLabel": "Nivel",
+    "levelValue": "Junior",
+    "originLabel": "Origen",
+    "originValue": "Costa Rica",
+    "imageAlt": "Ilustración en pixel art de un escritorio con una computadora frente a una ventana con un volcán de noche"
+  },
+  "projects": {
+    "eyebrow": "Proyectos",
+    "title": "Sistemas que la gente ya usa",
+    "description": "Cada ficha cuenta qué es, cuál fue mi rol y con qué lo construí.",
+    "status": {
+      "live": "En uso real",
+      "online": "En vivo",
+      "thesis": "Trabajo de graduación",
+      "internship": "Pasantía"
+    },
+    "viewDetails": "Ver ficha",
+    "viewDetailsFor": "Ver ficha de {{name}}",
+    "imageAlt": "Ilustración en pixel art del proyecto {{name}}",
+    "dialog": {
+      "kicker": "Ficha de proyecto",
+      "close": "Cerrar ficha",
+      "what": "Qué es",
+      "role": "Mi rol",
+      "stack": "Stack",
+      "result": "Resultado",
+      "links": "Enlaces",
+      "pending": "Ficha ampliada en preparación.",
+      "demo": "Demo con datos ficticios",
+      "code": "Código",
+      "live": "Sitio en vivo",
+      "gallery": "Capturas"
+    },
+    "items": {
+      "souvenirControl": {
+        "name": "Souvenir Control",
+        "kind": "Sistema de gestión · Comercio",
+        "what": "Sistema web para registrar las ventas por proveedor, hacer el cierre de caja en colones y dólares y exportar los reportes a Excel.",
+        "role": "Proyecto individual, de la idea al despliegue.",
+        "result": "Se usa en la tienda con ventas reales, y la administración recibe los reportes en Excel."
+      },
+      "marthaMassage": {
+        "name": "Martha Massage",
+        "kind": "Sitio web · Servicios",
+        "what": "Sitio web en dos idiomas para un negocio de masajes, con dominio propio. Incluye menú de servicios, contacto por WhatsApp y panel de administración.",
+        "role": "Proyecto freelance individual: sitio, panel de administración, base de datos y despliegue automático.",
+        "result": "La dueña administra servicios, galería, reseñas, textos y ajustes ella misma desde el panel."
+      },
+      "sitec": {
+        "name": "SITEC",
+        "kind": "Investigación · Turismo",
+        "what": "Sistema que estima la capacidad de carga turística, desarrollado para CEMEDE (UNA) como trabajo final de graduación. Incluye aplicación web y módulo de machine learning.",
+        "role": "Full stack y módulo de machine learning, en equipo.",
+        "result": ""
+      },
+      "mudeco": {
+        "name": "MUDECOOP",
+        "kind": "Pasantía · Restaurante",
+        "what": "Sitio web y sistema de gestión para el restaurante flotante de Manzanillo, de la cooperativa MUDECOOP R.L., con menú, reservas y contenido editable.",
+        "role": "Panel de administración completo, front y back: usuarios con roles, contenido, menú, galería y actividades.",
+        "result": ""
+      }
+    },
+    "gallery": {
+      "alt": "Captura {{index}} de {{total}} del proyecto {{name}}",
+      "show": "Ver captura {{index}} de {{total}}"
+    }
+  },
+  "stack": {
+    "eyebrow": "Stack",
+    "title": "Mi inventario",
+    "description": "Herramientas con las que llevo una idea del diseño a la base de datos.",
+    "inventory": "Inventario",
+    "slots": "{{used}} / {{total}}",
+    "emptySlot": "Vacío",
+    "categories": {
+      "frontend": "Frontend",
+      "language": "Lenguaje",
+      "backend": "Backend",
+      "database": "Base de datos",
+      "backendAuth": "Backend y auth",
+      "tooling": "Herramientas"
+    }
+  },
+  "about": {
+    "eyebrow": "Sobre mí",
+    "title": "La persona detrás de la pantalla",
+    "portraitBadge": "Jugadora 1",
+    "portraitAlt": "Retrato ilustrado en pixel art de Yeilin, con pelo rizado largo y una chaqueta café, frente a una laptop",
+    "speaker": "Yeilin",
+    "dialogue": [
+      "Soy bachiller en Ingeniería en Sistemas de Información por la Universidad Nacional de Costa Rica.",
+      "Me gusta construir cosas que la gente usa de verdad, de la idea al despliegue.",
+      "Hoy busco mi primer puesto como desarrolladora full stack. Si te gusta cómo trabajo, sigamos en contacto."
+    ],
+    "next": "Siguiente",
+    "contactCta": "Ir a contacto",
+    "clickHint": "Clic para continuar",
+    "progress": "Línea {{current}} de {{total}}",
+    "facts": {
+      "locationLabel": "Ubicación",
+      "locationValue": "Costa Rica",
+      "lookingLabel": "Buscando",
+      "lookingValue": "Primer rol full stack"
+    }
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "¿Siguiente nivel?",
+    "description": "Estoy abierta a oportunidades como desarrolladora full stack junior. Si crees que encajo en tu equipo o proyecto, escríbeme por cualquiera de estos canales.",
+    "available": "Disponible para trabajo remoto, híbrido o presencial",
+    "channels": {
+      "email": "Correo",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "whatsapp": "WhatsApp"
+    },
+    "pending": "Por confirmar"
+  },
+  "footer": {
+    "builtWith": "Hecho con Next.js, TypeScript y una que otra partida de 8 bits.",
+    "rights": "© {{year}} Yeilin Moya",
+    "backToTop": "Volver arriba"
+  }
+}

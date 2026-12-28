@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "title": "Yeilin Moya · Junior Full Stack Developer",
+    "description": "Portfolio of Yeilin Moya, junior full stack developer based in Costa Rica. Complete web systems, from design to database."
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "primaryNav": "Primary navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "home": "Yeilin Moya, back to top",
+    "newTab": "Opens in a new tab"
+  },
+  "nav": {
+    "inicio": "Home",
+    "proyectos": "Projects",
+    "stack": "Stack",
+    "sobreMi": "About",
+    "contacto": "Contact",
+    "talk": "Let's talk"
+  },
+  "hero": {
+    "available": "Open to work",
+    "location": "Costa Rica",
+    "timezone": "UTC-6",
+    "role": "Junior Full Stack Developer",
+    "tagline": "I build complete web systems, from design to database.",
+    "ctaProjects": "View projects",
+    "ctaContact": "Let's talk",
+    "ctaCv": "Download CV",
+    "player": "Player 1",
+    "classLabel": "Class",
+    "classValue": "Full Stack",
+    "levelLabel": "Level",
+    "levelValue": "Junior",
+    "originLabel": "Origin",
+    "originValue": "Costa Rica",
+    "imageAlt": "Pixel art illustration of a desk with a computer in front of a window showing a volcano at night"
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "Software people already use",
+    "description": "Each card covers what it is, what I did and what it was built with.",
+    "status": {
+      "live": "In real use",
+      "online": "Live",
+      "thesis": "Graduation project",
+      "internship": "Internship"
+    },
+    "viewDetails": "View details",
+    "viewDetailsFor": "View details for {{name}}",
+    "imageAlt": "Pixel art illustration for the project {{name}}",
+    "dialog": {
+      "kicker": "Project file",
+      "close": "Close details",
+      "what": "What it is",
+      "role": "My role",
+      "stack": "Stack",
+      "result": "Outcome",
+      "links": "Links",
+      "pending": "Full write-up in progress.",
+      "demo": "Demo with sample data",
+      "code": "Code",
+      "live": "Live site",
+      "gallery": "Screenshots"
+    },
+    "items": {
+      "souvenirControl": {
+        "name": "Souvenir Control",
+        "kind": "Management system · Retail",
+        "what": "Web system to record sales by supplier, close the cash register in colones and dollars, and export reports to Excel.",
+        "role": "Solo project, from the idea to deployment.",
+        "result": "It is used in the shop with real sales, and management receives the reports in Excel."
+      },
+      "marthaMassage": {
+        "name": "Martha Massage",
+        "kind": "Website · Services",
+        "what": "Two-language website for a massage business, on its own domain. It includes a services menu, WhatsApp contact and an admin panel.",
+        "role": "Solo freelance project: site, admin panel, database and automated deployment.",
+        "result": "The owner manages services, gallery, reviews, texts and settings herself from the panel."
+      },
+      "sitec": {
+        "name": "SITEC",
+        "kind": "Research · Tourism",
+        "what": "A system that estimates tourism carrying capacity, developed for CEMEDE (UNA) as a graduation project. Includes a web app and a machine learning module.",
+        "role": "Full stack and the machine learning module, as part of a team.",
+        "result": ""
+      },
+      "mudeco": {
+        "name": "MUDECOOP",
+        "kind": "Internship · Restaurant",
+        "what": "Website and management system for the floating restaurant in Manzanillo, run by the MUDECOOP R.L. cooperative, with a menu, reservations and editable content.",
+        "role": "Complete admin panel, front and back: users with roles, content, menu, gallery and activities.",
+        "result": ""
+      }
+    },
+    "gallery": {
+      "alt": "Screenshot {{index}} of {{total}} of the project {{name}}",
+      "show": "View screenshot {{index}} of {{total}}"
+    }
+  },
+  "stack": {
+    "eyebrow": "Stack",
+    "title": "My inventory",
+    "description": "Tools I use to take an idea from design to the database.",
+    "inventory": "Inventory",
+    "slots": "{{used}} / {{total}}",
+    "emptySlot": "Empty",
+    "categories": {
+      "frontend": "Frontend",
+      "language": "Language",
+      "backend": "Backend",
+      "database": "Database",
+      "backendAuth": "Backend & auth",
+      "tooling": "Tooling"
+    }
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "The person behind the screen",
+    "portraitBadge": "Player 1",
+    "portraitAlt": "Pixel art portrait of Yeilin, with long curly hair and a brown jacket, in front of a laptop",
+    "speaker": "Yeilin",
+    "dialogue": [
+      "I hold a bachelor's degree in Information Systems Engineering from the Universidad Nacional de Costa Rica.",
+      "I like building things people really use, from the idea to deployment.",
+      "I'm now looking for my first full stack role. If you like how I work, let's keep the conversation going."
+    ],
+    "next": "Next",
+    "contactCta": "Go to contact",
+    "clickHint": "Click to continue",
+    "progress": "Line {{current}} of {{total}}",
+    "facts": {
+      "locationLabel": "Location",
+      "locationValue": "Costa Rica",
+      "lookingLabel": "Looking for",
+      "lookingValue": "First full stack role"
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Next level?",
+    "description": "I'm open to junior full stack opportunities. If you think I'd fit your team or project, reach out through any of these channels.",
+    "available": "Open to remote, hybrid or on-site work",
+    "channels": {
+      "email": "Email",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "whatsapp": "WhatsApp"
+    },
+    "pending": "To confirm"
+  },
+  "footer": {
+    "builtWith": "Built with Next.js, TypeScript and quite a few 8-bit sessions.",
+    "rights": "© {{year}} Yeilin Moya",
+    "backToTop": "Back to top"
+  }
+}
